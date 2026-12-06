@@ -1,0 +1,6 @@
+data/
+*.parquet
+/trade.csv
+__pycache__/
+bin/
+obj/
